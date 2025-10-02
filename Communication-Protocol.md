@@ -1,1 +1,0 @@
-For communication we will use Discord and set small sub teams each sprint to have easier conflict management.
