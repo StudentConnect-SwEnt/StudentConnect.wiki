@@ -7,3 +7,5 @@
 * Sprint 5 → Ali
 * Sprint 6 → Othmane
 * Sprint 7 → Amir
+
+For each Sprint, the Scrum Master and Product Owner roles will rotate among team members to ensure everyone gains equal practice and experience, while still contributing as Developers.
